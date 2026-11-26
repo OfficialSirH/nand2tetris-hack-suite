@@ -1,6 +1,6 @@
 use utils::ToPeekingTakeWhile;
 
-use crate::tokenizer::{Tokenize, TryTokenize};
+use crate::vm::{Tokenize, TryTokenize};
 
 pub struct Number(pub u16);
 

@@ -2,7 +2,7 @@ use std::iter::Peekable;
 
 use utils::ToPeekingTakeWhile;
 
-use crate::tokenizer::{Tokenize, TryTokenize};
+use crate::vm::{Tokenize, TryTokenize};
 
 pub struct Identifier(pub String);
 

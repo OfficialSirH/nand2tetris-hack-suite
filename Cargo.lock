@@ -31,5 +31,6 @@ version = "0.1.0"
 name = "vm_translator"
 version = "0.1.0"
 dependencies = [
+ "assembler",
  "utils",
 ]

@@ -1,6 +1,6 @@
-use std::{collections::HashSet, iter::Peekable};
-
 use crate::tokens::{Token, raw::RawToken};
+use assembler::tokens::Instruction as AssemblyToken;
+use std::{collections::HashSet, iter::Peekable};
 
 pub type SymbolsTable = HashSet<String>;
 
@@ -50,4 +50,8 @@ pub trait TryParse {
     fn try_parse(value: &str, iter: &mut impl Iterator<Item = RawToken>) -> Option<Self>
     where
         Self: Sized;
+}
+
+pub trait Translate {
+    fn translate(self) -> Vec<AssemblyToken>;
 }

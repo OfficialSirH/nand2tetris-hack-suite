@@ -1,4 +1,4 @@
-use crate::tokenizer::TryParse;
+use crate::vm::TryParse;
 
 pub enum Branching {}
 

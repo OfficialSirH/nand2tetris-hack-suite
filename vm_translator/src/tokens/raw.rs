@@ -2,7 +2,7 @@ use identifier::Identifier;
 use number::Number;
 use special_char::SpecialChar;
 
-use crate::tokenizer::TryTokenize;
+use crate::vm::TryTokenize;
 
 pub mod identifier;
 pub mod number;

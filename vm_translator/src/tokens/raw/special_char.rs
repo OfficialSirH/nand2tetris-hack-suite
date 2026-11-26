@@ -1,4 +1,4 @@
-use crate::tokenizer::TryTokenize;
+use crate::vm::TryTokenize;
 
 pub enum SpecialChar {
     Colon,

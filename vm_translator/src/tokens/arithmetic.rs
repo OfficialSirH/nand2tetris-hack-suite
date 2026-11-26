@@ -1,4 +1,4 @@
-use crate::{tokenizer::TryParse, tokens::raw::RawToken};
+use crate::{tokens::raw::RawToken, vm::TryParse};
 
 pub enum Arithmetic {
     Add,

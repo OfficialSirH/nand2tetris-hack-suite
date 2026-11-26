@@ -1,5 +1,6 @@
-mod tokenizer;
+mod constants;
 mod tokens;
+mod vm;
 
 pub const DEFAULT_INPUT_NAME: &'static str = "prog.vm";
 pub const DEFAULT_OUTPUT_NAME: &'static str = "prog.asm";
